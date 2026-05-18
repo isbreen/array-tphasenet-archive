@@ -1,6 +1,12 @@
 # Array phase detection using TPhaseNet models
 
-Code and configurations for the paper **Adapting deep learning phase detectors for seismic array processing**.
+## Note
+
+This repository contains the archived release version of the code used for publication and DOI generation.
+
+For the actively maintained development repository, see:
+
+https://github.com/NORSAR-official/array-tphasenet
 
 ## Documentation
 
